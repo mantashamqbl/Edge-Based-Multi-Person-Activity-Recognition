@@ -14,6 +14,10 @@ The recognized activity and location of each person are displayed on a local OLE
 
 <img width="835" height="507" alt="Screenshot 2026-12-12 194232" src="https://github.com/user-attachments/assets/6127b46e-e841-43e4-b8f1-237bab187feb" />
 
+<img width="906" height="575" alt="Target_Feature_Window" src="https://github.com/user-attachments/assets/3012184a-604e-4fd0-82db-786471fc3e4f" />
+
+<img width="567" height="750" alt="Screenshot 2026-12-12 194526" src="https://github.com/user-attachments/assets/ac42a004-4f4b-446c-b871-1bd3f96d0662" />
+
 
 
 
