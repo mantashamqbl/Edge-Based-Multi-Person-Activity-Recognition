@@ -43,6 +43,3 @@ The system recognizes sitting, standing, and walking activities for up to three 
 
 Mantasha Maqbool
 
-M.Tech Artificial Intelligence
-
-Amity University Noida
