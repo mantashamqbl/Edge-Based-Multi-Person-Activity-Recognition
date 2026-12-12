@@ -1,0 +1,1 @@
+See README.md for the combined project, static Wi-Fi IP, phone connection steps, wiring and dataset/model limitations.\n

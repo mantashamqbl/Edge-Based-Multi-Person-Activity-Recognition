@@ -1,0 +1,12 @@
+Dataset integration report
+==========================
+CSV files: 9
+Raw rows: 1450
+Classes used for activity model: SIT, STAND, WALK
+40-frame windows (5-frame hop): 78
+Window counts: {np.str_('SIT'): np.int64(31), np.str_('STAND'): np.int64(30), np.str_('WALK'): np.int64(17)}
+Model: StandardScaler + multinomial LogisticRegression
+Training accuracy on overlapping training windows: 1.000
+This is NOT an independent test accuracy.
+EMPTY rows are excluded from activity model; live zero-target radar frames display NO PERSON.
+Participant 2 data: SIT and STAND only; no WALK examples supplied.
