@@ -6,7 +6,6 @@ Unlike camera-based systems, the proposed solution preserves user privacy by pro
 
 The recognized activity and location of each person are displayed on a local OLED display. The system is designed for applications such as elderly care, smart buildings, rehabilitation monitoring, and workplace ergonomics.
 
-<img width="1030" height="485" alt="Screenshot 2026-12-12 193930" src="https://github.com/user-attachments/assets/0cd9a43f-7d91-465b-b253-d54313646bc9" />
 
 <img width="912" height="520" alt="Screenshot 2026-12-12 194109" src="https://github.com/user-attachments/assets/781aa04b-0723-403a-919e-3031507673f4" />
 
